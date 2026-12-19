@@ -62,7 +62,8 @@ code{font:400 .84rem/1.5 ui-monospace,Consolas,monospace;display:block;overflow-
 .badge.warning{background:#fff0db}
 .affected{font-size:.8rem;color:var(--muted)}
 details p,#issues>p{background:#f4f7fc;color:#394a69;border-radius:8px;padding:14px;margin-bottom:14px;font-size:.92rem}
-footer{text-align:center;padding:26px 0 44px}
+footer{text-align:center;padding:26px 0 30px}
+footer a{display:inline-block;line-height:44px;color:var(--blue);text-decoration:underline;text-underline-offset:3px}
 dialog{width:min(480px,94%);color:inherit;margin:auto}
 dialog p{color:var(--muted);margin:16px 0}
 dialog::backdrop{background:#13264475}
