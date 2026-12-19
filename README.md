@@ -61,6 +61,10 @@ The tests use fixtures and simulated browser controls. They make no network call
 
 Publish the repository to GitHub. In **Settings → Pages**, choose **Deploy from a branch**, then **main** and **/docs**. Save and wait for the first Pages build. All asset URLs are relative, so project subpaths work without configuration. See [GitHub Pages publishing sources](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
 
+## Maintainer
+
+[@Mrperfect95](https://github.com/Mrperfect95)
+
 ## License
 
 [MIT](LICENSE) © 2026 Will It Clone? contributors
